@@ -1,0 +1,28 @@
+/* src/components/ReceiptModal/ReceiptModal.css */
+.receipt-overlay { 
+  position: fixed; top: 0; left: 0; right: 0; bottom: 0; 
+  background: rgba(0,0,0,0.7); display: flex; 
+  justify-content: center; align-items: center; z-index: 10000; padding: 16px; 
+}
+.receipt-content { 
+  background: #fff; border-radius: 12px; width: 380px; 
+  display: flex; flex-direction: column; max-height: 90vh; 
+  box-shadow: 0 25px 50px -12px rgba(0,0,0,0.3); overflow: hidden; 
+}
+.receipt-header { 
+  padding: 14px 20px; background: #1e293b; color: #fff; 
+  display: flex; justify-content: space-between; align-items: center; 
+}
+.receipt-body { padding: 20px; overflow-y: auto; flex: 1; }
+.k80-paper { font-family: 'Courier New', Courier, monospace; color: #000; background: #fff; }
+.receipt-title { text-align: center; font-weight: 800; font-size: 18px; margin-bottom: 10px; }
+.receipt-info { font-size: 12px; margin-bottom: 20px; }
+.receipt-row { display: flex; justify-content: space-between; margin-bottom: 6px; }
+.receipt-divider { border-top: 1px dashed #000; margin: 10px 0; }
+.receipt-footer { text-align: center; margin-top: 30px; font-size: 11px; }
+.action-bar { 
+  padding: 16px 20px; border-top: 1px solid #e5e7eb; 
+  background: #f9fafb; display: flex; gap: 10px; 
+}
+.btn-close { flex: 1; padding: 12px; border: 1px solid #d1d5db; background: #fff; border-radius: 8px; font-weight: 700; cursor: pointer; }
+.btn-print { flex: 2; padding: 12px; border: none; background: #10b981; color: #fff; border-radius: 8px; font-weight: 700; cursor: pointer; }

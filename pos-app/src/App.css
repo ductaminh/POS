@@ -1,0 +1,9 @@
+/* src/App.css */
+* { box-sizing: border-box; }
+body { margin: 0; font-family: 'Inter', system-ui, sans-serif; background-color: #f3f4f6; }
+.app-layout { 
+  display: flex; height: 100vh; overflow: hidden; 
+}
+.main-content { 
+  flex: 1; display: flex; overflow: hidden; background: #fff; 
+}

@@ -1,0 +1,27 @@
+/* src/components/RecipeModal/RecipeModal.css */
+.recipe-overlay { 
+  position: fixed; top: 0; left: 0; right: 0; bottom: 0; 
+  background: rgba(0,0,0,0.5); display: flex; 
+  justify-content: center; align-items: center; z-index: 9999; padding: 16px; 
+}
+.recipe-content { 
+  background: #fff; border-radius: 20px; width: 100%; max-width: 550px; 
+  display: flex; flex-direction: column; max-height: 85vh; 
+  box-shadow: 0 25px 50px -12px rgba(0,0,0,0.15); overflow: hidden; 
+}
+.recipe-header { 
+  padding: 20px 24px; border-bottom: 1px solid #e5e7eb; background: #374151; color: #fff; 
+  display: flex; justify-content: space-between; align-items: center; 
+}
+.recipe-body { padding: 24px; overflow-y: auto; flex: 1; }
+.recipe-section-title { font-size: 14px; font-weight: 800; color: #111827; margin-bottom: 12px; display: flex; align-items: center; gap: 8px; }
+.step-item { display: flex; gap: 12px; margin-bottom: 12px; font-size: 14px; color: #374151; }
+.step-number { 
+  display: flex; justify-content: center; align-items: center; 
+  min-width: 24px; height: 24px; border-radius: 50%; 
+  background: #e0e7ff; color: #4338ca; font-weight: 800; font-size: 11px; margin-top: 1px; 
+}
+.recipe-tip { background: #ecfdf5; border: 1px solid #a7f3d0; padding: 16px; border-radius: 12px; margin-top: 20px; }
+.recipe-tip-title { margin: 0 0 6px 0; color: #047857; font-size: 13px; font-weight: 800; display: flex; align-items: center; gap: 6px; }
+.recipe-tip-text { margin: 0; font-size: 12px; color: #065f46; line-height: 1.6; font-style: italic; }
+.recipe-footer { padding: 18px 24px; border-top: 1px solid #e5e7eb; background: #f9fafb; display: flex; justify-content: flex-end; }

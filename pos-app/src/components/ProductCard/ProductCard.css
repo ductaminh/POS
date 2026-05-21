@@ -1,0 +1,55 @@
+/* src/components/ProductCard/ProductCard.css */
+.product-card {
+  background-color: #fff;
+  border-radius: 16px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.04), 0 1px 3px rgba(0,0,0,0.02);
+  border: 1px solid #f3f4f6;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  position: relative;
+  transition: all 0.2s ease;
+}
+
+.product-category {
+  position: absolute;
+  top: 12px;
+  right: 12px;
+  font-size: 11px;
+  background-color: #f3f4f6;
+  color: #4b5563;
+  padding: 3px 10px;
+  border-radius: 20px;
+  font-weight: 600;
+}
+
+.product-info { padding: 20px; flex: 1; display: flex; flex-direction: column; }
+.product-name { margin: 0 0 8px 0; font-size: 16px; font-weight: 700; color: #1f2937; padding-right: 45px; }
+.product-price { margin: 0 0 14px 0; font-weight: 800; color: #ef4444; font-size: 17px; }
+
+.stock-badge {
+  font-size: 11px;
+  padding: 4px 10px;
+  border-radius: 20px;
+  font-weight: 700;
+}
+
+.recipe-btn {
+  background: none;
+  border: none;
+  color: #3b82f6;
+  cursor: pointer;
+  font-size: 12px;
+  font-weight: 600;
+  text-decoration: underline;
+}
+
+.order-btn {
+  width: 100%;
+  padding: 14px;
+  border: none;
+  border-top: 1px solid #f3f4f6;
+  font-weight: 700;
+  font-size: 14px;
+  cursor: pointer;
+}
